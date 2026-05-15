@@ -1,0 +1,91 @@
+:root {
+  --fundo: #0f172a;
+  --card: #1e293b;
+  --texto: #f1f5f9;
+  --destaque: #3b82f6;
+  --sucesso: #22c55e;
+  --sombra: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  padding: 20px;
+}
+
+.topo {
+  text-align: center;
+  margin-bottom: 20px;
+  animation: aparecer 1s ease;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.painel {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.info {
+  background: var(--card);
+  padding: 10px 15px;
+  border-radius: 10px;
+}
+
+.btn {
+  background: var(--destaque);
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.tabuleiro {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.carta {
+  height: 90px;
+  background: var(--card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  border-radius: 10px;
+  box-shadow: var(--sombra);
+}
+
+.virada {
+  background: var(--destaque);
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
